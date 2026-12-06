@@ -144,6 +144,14 @@
         [
             "LocalLiveClock",
             1
+        ],
+        [
+            "HideNewspapers",
+            0
+        ],
+        [
+            "OldDiff",
+            0
         ]
     ]
 }
